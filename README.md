@@ -8,6 +8,7 @@
 | Site | [spacepeak.co](https://spacepeak.co), built from `main` |
 | Live | Since 2026-11-28, on Paul's word |
 | Where it stands | The [project board](https://github.com/orgs/Colorado-Startups/projects/11) (start at Next) and [Wiki](https://github.com/Colorado-Startups/space-peak/wiki) |
+| Joint project | [Satellite Sling](https://github.com/Colorado-Startups/satellite-sling) ([Project Board #72](https://github.com/orgs/Colorado-Startups/projects/72)): standalone open-source launch blueprint |
 | Start | [docs/START-HERE.md](docs/START-HERE.md), then [CONTRIBUTING.md](CONTRIBUTING.md) |
 | Contribute | Corrections, sources, organisations, questions and tooling welcome via [Discussions](https://github.com/Colorado-Startups/space-peak/discussions) under the [Code of Conduct](CODE_OF_CONDUCT.md) |
 | Whose | Southern Colorado region, built jointly by [Colorado Startups](https://coloradostartups.org) and [Colorado Compute](https://coloradoai.us). Siblings: Photon Mountain, Fusion Canyon, Genome Basin, Aero Plateau, Therma Caldera, Helios Mesa. [Brand guide (`v5.10.0`)](https://colorado-startups.github.io/brand/) |
