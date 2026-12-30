@@ -8,10 +8,10 @@ flowchart LR
   K -- red --> C
   K -- green --> R["A maintainer reads the whole diff"]
   R --> M["Squash merge"]
-  M --> W["Colorado-Startups/website deploys spacepeak.co"]
+  M --> W["Colorado-Startups/website deploys fluxon-ridge.coloradostartups.org"]
 ```
 
-Space Peak is open to everyone. Corrections, sources, organisations, tooling fixes and good questions all count. You do not need to be an engineer to help.
+Fluxon Ridge is open to everyone. Corrections, sources, organisations, tooling fixes and good questions all count. You do not need to be an engineer to help.
 
 Mountain facts live in `02_substance/claims_register.md`, each with its status.
 
@@ -38,7 +38,7 @@ Issues labelled `good first issue` are a good place to start.
 
 | Rule | Checked by |
 | --- | --- |
-| Every source is an `https` URL with its publisher | Maintained in `Colorado-Startups/website` (`sites/space-peak/pack/anchors.json`) |
+| Every source is an `https` URL with its publisher | Maintained in `Colorado-Startups/website` (`sites/fluxon-ridge/pack/anchors.json`) |
 | `read` is the ISO date you read it, never a future one | The same schema |
 | A quote is 15 words or fewer | The same schema |
 | Each fact and location names its source by `id` | The same schema |

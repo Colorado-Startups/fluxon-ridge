@@ -7,7 +7,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Each organisation on spacepeak.co needs one public source that says
+        Each organisation on fluxon-ridge.coloradostartups.org needs one public source that says
         what it does and where. A maintainer turns this issue into a file in
         `data/orgs/` and checks the source before it goes live.
   - type: input

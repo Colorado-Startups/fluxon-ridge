@@ -2,9 +2,9 @@
  "type": "FeatureCollection",
  "generated": {
   "by": "04_tools/space_peak_map.py",
-  "date": "2026-12-11",
+  "date": "2026-12-29",
   "register": "02_substance/claims_register.md",
-  "register_git_blob": "3464ea27bb4ea662890f8bf31b35edd0766b572c",
+  "register_git_blob": "4a73437c1473fcc49ddf4ada31891c4817617434",
   "license": "CC0-1.0"
  },
  "features": [
@@ -12,7 +12,7 @@
    "type": "Feature",
    "properties": {
     "layer": "region",
-    "name": "Colorado Startups region: Space Peak",
+    "name": "Colorado Startups region: Fluxon Ridge",
     "whose": "The coloradostartups.org region, not this repository's launch complex",
     "roads": [
      "I-25",
@@ -36,8 +36,8 @@
      "R-04",
      "R-05"
     ],
-    "source": "Colorado-Startups/website data/geo/regions.geojson at a5dfeb75477561c87b8f6231b92e33644802754c",
-    "source_url": "https://github.com/Colorado-Startups/website/blob/a5dfeb75477561c87b8f6231b92e33644802754c/data/geo/regions.geojson"
+    "source": "Colorado-Startups/website data/geo/regions.geojson at 9a37dd2bff9d813d1a5c66d24beb406299b07347",
+    "source_url": "https://github.com/Colorado-Startups/website/blob/9a37dd2bff9d813d1a5c66d24beb406299b07347/data/geo/regions.geojson"
    },
    "geometry": {
     "type": "Polygon",

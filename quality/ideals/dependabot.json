@@ -1,5 +1,5 @@
 {
-  "ideal": "Dependabot keeps Space Peak's pinned GitHub Actions current after a week's cooldown, and each update lands as a small reviewed pull request.",
+  "ideal": "Dependabot keeps Fluxon Ridge's pinned GitHub Actions current after a week's cooldown, and each update lands as a small reviewed pull request.",
   "sources": [
     {"title": "GitHub Docs: Dependabot options reference", "url": "https://docs.github.com/en/code-security/reference/supply-chain-security/dependabot-options-reference", "date": "2026-11-16"}
   ],

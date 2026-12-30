@@ -1,15 +1,15 @@
-# Space Peak
+# Fluxon Ridge
 
 Instructions for every coding agent in this repo. OpenCode reads this file, and Claude Code reads it through `CLAUDE.md` ([OpenCode rules](https://opencode.ai/docs/rules), [Claude Code memory](https://code.claude.com/docs/en/memory), read 2026-11-11). They bind agents exactly as they bind people.
 
 | Topic | Rule |
 | --- | --- |
-| What this repo is | A speculative venture thesis for a mass driver in a Colorado peak (`00_project_system/MASTER_PLAN.md`, Decision 2026-11-16). This repo holds substance and claims while `spacepeak.co` builds from `Colorado-Startups/website` |
-| Next work | The [Space Peak project board](https://github.com/orgs/Colorado-Startups/projects/11). Bugs and quick fixes are issues; larger work is a card until a session takes it |
+| What this repo is | A speculative venture thesis for a mass driver in a Colorado peak (`00_project_system/MASTER_PLAN.md`, Decision 2026-11-16). This repo holds substance and claims while `fluxon-ridge.coloradostartups.org` builds from `Colorado-Startups/website` |
+| Next work | The [Fluxon Ridge project board](https://github.com/orgs/Colorado-Startups/projects/11). Bugs and quick fixes are issues; larger work is a card until a session takes it |
 | Mountain facts | Claims about a peak live in `02_substance/claims_register.md`, each with its status |
 | Before writing prose | Read `01_doctrine/voice.md` |
-| Publication | `spacepeak.co` is live (2026-11-28, #212), built and deployed from `Colorado-Startups/website` (`region/`). Public copy changes here run the publish gate before merge |
-| Build | Retired from this repo in #315; `spacepeak.co` builds in `Colorado-Startups/website` (`region/`). This repo keeps `01_doctrine/tokens.css` (synced to `Colorado-Startups/brand@v5.10.0`, Decision 147: Hero Agents terminology for Colorado Startups characters, leaving coding-agent governance untouched), substance, claims, and Python gates |
+| Publication | `fluxon-ridge.coloradostartups.org` is live (renamed from `spacepeak.co` under Brand Decision 152), built and deployed from `Colorado-Startups/website` (`region/`). Public copy changes here run the publish gate before merge |
+| Build | Retired from this repo in #315; `fluxon-ridge.coloradostartups.org` builds in `Colorado-Startups/website` (`region/`). This repo keeps `01_doctrine/tokens.css` (synced to `Colorado-Startups/brand@v6.1.0`, Decisions 147, 152, and 153: Hero Agents terminology for Colorado Startups characters, leaving coding-agent governance untouched), substance, claims, and Python gates |
 | Live-site setup | Live-site reference, the Quality runner and local-only metrics: [docs/RUNNING-CHECKS.md](docs/RUNNING-CHECKS.md#live-site-setup). A fix merged without an issue still gets one, closed with "Fixed by #N" |
 | Test locally | Light only: one Python checker or contract test (under 30s) |
 | Test in CI | `.github/workflows/ci.yml` runs self-tests, card and map checks, contract test, local run check (`quality/local-check.test.mjs`), claims and voice checkers. Never run the whole suite here |

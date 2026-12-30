@@ -71,7 +71,7 @@ jobs:
               : v && typeof v === "object" && walk(v));
             walk(run);'
 
-      # The Space Peak map (03_deliverables/map) is served beside the two pages, at /map/.
+      # The Fluxon Ridge map (03_deliverables/map) is served beside the two pages, at /map/.
       - name: Add the map
         run: mkdir -p quality/dist/map && cp 03_deliverables/map/index.html 03_deliverables/map/space_peak_map.geojson quality/dist/map/
 

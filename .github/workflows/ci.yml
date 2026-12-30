@@ -3,7 +3,7 @@ name: ci
 # The Bastion CI standard (templates/ci/README.md), called as SoulCraft-Org/bastion, not its old name git-crafter: a reusable
 # workflow does not follow a repo rename. The pin is the one bastion's own template labels v7.2.0; it is past that tag and
 # includes SoulCraft-Org/bastion#726, so the caller check knows the new name. The ruleset requires one check from it, ci / ci-ok,
-# plus DCO. One short job runs every Space Peak check in under a second: the claims checker (claim
+# plus DCO. One short job runs every Fluxon Ridge check in under a second: the claims checker (claim
 # labels; it only warns), the voice lint (blocks only on dashes), the self-tests, the
 # contract test, the map --check, the card pictures --check and the check of quality/data/local.json
 # (quality/local-check.test.mjs). Live site builds moved to the shared website repository.

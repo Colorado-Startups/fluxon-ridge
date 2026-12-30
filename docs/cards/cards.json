@@ -1,4 +1,4 @@
-{"_about": "One picture per board card, drawn by 04_tools/space_peak_cards.py into docs/cards/generated/<slug>.svg. Each card's body links https://raw.githubusercontent.com/Colorado-Startups/space-peak/main/docs/cards/generated/<slug>.svg with alt as the image text. card is the board title, for finding the card. steps are 2 to 4 [tag, text] boxes; the last is the goal. Labels follow the card's body and, for an estimate, its register row.",
+{"_about": "One picture per board card, drawn by 04_tools/space_peak_cards.py into docs/cards/generated/<slug>.svg. Each card's body links https://raw.githubusercontent.com/Colorado-Startups/fluxon-ridge/main/docs/cards/generated/<slug>.svg with alt as the image text. card is the board title, for finding the card. steps are 2 to 4 [tag, text] boxes; the last is the goal. Labels follow the card's body and, for an estimate, its register row.",
  "cards": [
   {"slug": "one-core-quality-build", "card": "A one-core Quality build",
    "alt": "Flow: the 2-core runner costs $0 on a public repo and the slim runner has no Chrome, so this reopens if the repo goes private or Bastion splits the browser collect",
@@ -13,13 +13,13 @@
    "alt": "Flow: Colorado Compute's brand kit now exists, brand decision 76 sets the joint line in type only, so the masthead keeps the name in type and no logo",
    "steps": [["Kit", "Colorado Compute's kit exists"], ["Rule", "Brand decision 76:\ntype only"], ["Kept", "The name in type, no logo"]]},
   {"slug": "domain-renews", "card": "Domain renews 2027-11-16",
-   "alt": "Flow: in October 2027, check the renewal and its payment; on 2027-11-16 spacepeak.co renews",
-   "steps": [["2027-10", "Check the renewal and its payment"], ["2027-11-16", "spacepeak.co renews"]]},
+   "alt": "Flow: in October 2027, check the renewal and its payment; on 2027-11-16 spacepeak.co ($0 hold) renews",
+   "steps": [["2027-10", "Check the renewal and its payment"], ["2027-11-16", "spacepeak.co ($0 hold)\nrenews"]]},
   {"slug": "community-profile-cache", "card": "GitHub's community profile cache",
    "alt": "Flow: the Community Standards page shows every check met, the profile API still reads 87% from its 2026-11-16 cache, and community-file merges do not refresh it, so read it weekly",
    "steps": [["Page", "Every Community Standards check met"], ["API", "87%, cached since 2026-11-16"], ["Next", "Read it weekly; merges do not refresh it"]]},
   {"slug": "brand-v5-second-pass", "card": "Brand v5.4.0 release pin",
-   "alt": "Flow: Space Peak pinned brand v5.0.0-rc.3 in #302 and dropped the alpha.7 hold after brand#221 closed; upstream Brand is now v5.4.0, so next step bumps brand.lock.json to v5.4.0",
+   "alt": "Flow: Fluxon Ridge pinned brand v5.0.0-rc.3 in #302 and dropped the alpha.7 hold after brand#221 closed; Brand v6.1.0 is now shipped (Decisions 152 and 153)",
    "steps": [["Pinned", "v5.0.0-rc.3 (#302),\nalpha.7 hold dropped"], ["Upstream", "Brand v5.4.0 released\n(brand#221 closed)"], ["Next", "Pin v5.4.0 in\nbrand.lock.json"]]},
   {"slug": "admin-readings-age", "card": "Admin readings under a day old",
    "alt": "Flow: a local collect writes the admin readings, their age has a goal of 24 hours and a near band of 72, so rerun it when a session works here or find a CI route with no new credential",
@@ -33,8 +33,8 @@
   {"slug": "region-games-sync", "card": "Region Games live feed and auto-PR sync",
    "alt": "Flow: daily sync-cs-data.yml opens an issue on drift; next step adds auto-PR sync and local events/startups parity with coloradostartups.org Region Games",
    "steps": [["Now", "Daily sync-cs-data.yml\nopens drift issue"], ["Next", "Auto-PR sync & live\nlocal events/startups"], ["Goal", "Zero-touch Region\nGames parity"]]},
-  {"slug": "space-peak-smooth-loop", "card": "Smooth Space Peak region loop (93 sq mi)",
-   "alt": "Flow: website#259 smoothed Space Peak to I-25, Northgate Blvd, CO-83, CO-21 and CO-16 at 93 sq mi; space-peak#307 rebuilt the map and moved Kratos inside the loop",
-   "steps": [["Upstream", "website#259 (a5dfeb7):\n5 roads, 93 sq mi"], ["Shipped", "space-peak#307:\nmap, claims, Kratos"], ["Live", "0.98x Silicon Valley,\n22.7 mi span"]]}
+  {"slug": "space-peak-smooth-loop", "card": "Smooth Fluxon Ridge region loop (93 sq mi)",
+   "alt": "Flow: website#259 smoothed Fluxon Ridge to I-25, Northgate Blvd, CO-83, CO-21 and CO-16 at 93 sq mi; fluxon-ridge#307 rebuilt the map and moved Kratos inside the loop",
+   "steps": [["Upstream", "website#259 (a5dfeb7):\n5 roads, 93 sq mi"], ["Shipped", "fluxon-ridge#307:\nmap, claims, Kratos"], ["Live", "0.98x Silicon Valley,\n22.7 mi span"]]}
  ]
 }

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="104" viewBox="0 0 640 104" font-family="Atkinson Hyperlegible, system-ui, sans-serif" role="img">
-<title>Flow: Space Peak pinned brand v5.0.0-rc.3 in #302 and dropped the alpha.7 hold after brand#221 closed; upstream Brand is now v5.4.0, so next step bumps brand.lock.json to v5.4.0</title>
+<title>Flow: Fluxon Ridge pinned brand v5.0.0-rc.3 in #302 and dropped the alpha.7 hold after brand#221 closed; Brand v6.1.0 is now shipped (Decisions 152 and 153)</title>
 <rect width="640" height="104" fill="#FFFFFF"/>
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6D47B8"/></marker></defs>
 <text x="104.667" y="24" font-size="12" font-weight="bold" text-anchor="middle" fill="#001970">Pinned</text>

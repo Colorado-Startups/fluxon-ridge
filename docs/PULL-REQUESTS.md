@@ -25,7 +25,7 @@ Commits that GitHub verifies as coming from `Colorado-Startups` org members skip
 
 ## Licensing of your contribution
 
-Space Peak is dedicated to the public domain under CC0 1.0, and its code is also offered under 0BSD. See the [README's License section](../README.md#license). Your contribution comes in under the same terms. Do not submit material you cannot release that way, such as someone else's copyrighted text, images or data.
+Fluxon Ridge is dedicated to the public domain under CC0 1.0, and its code is also offered under 0BSD. See the [README's License section](../README.md#license). Your contribution comes in under the same terms. Do not submit material you cannot release that way, such as someone else's copyrighted text, images or data.
 
 ## Help from an AI agent
 

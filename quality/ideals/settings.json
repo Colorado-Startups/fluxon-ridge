@@ -1,5 +1,5 @@
 {
-  "ideal": "Space Peak's settings protect main with rules no one bypasses, require CI and sign-off, grant least access, and bill nothing.",
+  "ideal": "Fluxon Ridge's settings protect main with rules no one bypasses, require CI and sign-off, grant least access, and bill nothing.",
   "sources": [
     {"title": "GitHub Docs: About rulesets", "url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets", "date": "2026-11-16"}
   ],

@@ -2,16 +2,16 @@
 
 | Report | Where |
 | --- | --- |
-| Preferred | [GitHub private vulnerability reporting](https://github.com/Colorado-Startups/space-peak/security/advisories/new) |
+| Preferred | [GitHub private vulnerability reporting](https://github.com/Colorado-Startups/fluxon-ridge/security/advisories/new) |
 | Email | info@coloradostartups.org |
-| Machine-readable | [`/.well-known/security.txt`](https://spacepeak.co/.well-known/security.txt) (RFC 9116), served by `@cs/region` in `Colorado-Startups/website` |
+| Machine-readable | [`/.well-known/security.txt`](https://fluxon-ridge.coloradostartups.org/.well-known/security.txt) (RFC 9116), served by `@cs/region` in `Colorado-Startups/website` |
 | Never | A public issue |
 
 No bounty. Acknowledgement within seven days is the goal.
 
 ## Risks
 
-Space Peak is documents and a static website: no accounts, data-storing forms, user data or credentials in normal operation.
+Fluxon Ridge is documents and a static website: no accounts, data-storing forms, user data or credentials in normal operation.
 
 | Realistic risk, in order | Guard |
 | --- | --- |
@@ -21,7 +21,7 @@ Space Peak is documents and a static website: no accounts, data-storing forms, u
 
 ## Headers
 
-`Colorado-Startups/website` (`@cs/region`) sets security headers on Cloudflare Workers static assets for `spacepeak.co`.
+`Colorado-Startups/website` (`@cs/region`) sets security headers on Cloudflare Workers static assets for `fluxon-ridge.coloradostartups.org`.
 
 | Header | Value, in short |
 | --- | --- |
@@ -59,7 +59,7 @@ From the maintainer's house standard, [Bastion `rules/writing-and-gates.md`](htt
 
 | What | Policy |
 | --- | --- |
-| Live site (`spacepeak.co`) | Built and served via `@cs/region` in `Colorado-Startups/website` |
+| Live site (`fluxon-ridge.coloradostartups.org`) | Built and served via `@cs/region` in `Colorado-Startups/website` |
 | `04_tools/` | No third-party dependencies, deliberately: checks must run identically on a laptop and in CI, with nothing to install or go stale |
 | GitHub Actions | SHA-pinned, not tagged, so a moved tag cannot change what runs. Bastion's `ci-standard.yml` conformance step checks its own pin |
 | `.github/workflows/actions.lock` | Each action `pages.yml` runs, and those they call, at its commit. `gh actions-lock --verify` checks it; a pin change updates it in the same pull request |

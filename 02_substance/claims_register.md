@@ -96,9 +96,9 @@ Notes the table cannot hold:
 
 ## The Colorado Startups region loop
 
-These rows record the website's definition, not this repository's. On coloradostartups.org, "Space Peak" is also the Colorado Startups region for Colorado Springs and Fountain. That region is a loop of major roads. It is not a launch complex and says nothing about where a mass driver would go. The map draws it as its own layer. spacepeak.co now labels its region Southern Colorado ([brand plan §7](https://github.com/Colorado-Startups/brand/blob/97932f439f6b894b3d804374d674f4b99b20936e/docs/brand-update/plan-r4.md#7-regions-symbols-3d-and-motion)). Its loop and towns wait for Paul's word.
+These rows record the website's definition, not this repository's. On coloradostartups.org, **Fluxon Ridge** (`fluxon-ridge`, `fluxon-ridge.coloradostartups.org`, renamed from Space Peak under Brand Decision 152 on 2026-12-28) is the Colorado Startups region for Colorado Springs and Fountain. That region is a loop of major roads. It is not a launch complex and says nothing about where a mass driver would go. The map draws it as its own layer. The standalone open-source launch project lives at `Colorado-Startups/satellite-sling`.
 
-Every row cites one source: `Colorado-Startups/website`, [data/geo/regions.geojson](https://github.com/Colorado-Startups/website/blob/a5dfeb75477561c87b8f6231b92e33644802754c/data/geo/regions.geojson), feature `space-peak`, at commit `a5dfeb75477561c87b8f6231b92e33644802754c`. That repository's [data/geo/README.md](https://github.com/Colorado-Startups/website/blob/a5dfeb75477561c87b8f6231b92e33644802754c/data/geo/README.md) says the loop is traced from US Census TIGERweb road lines (updated 2026-12-11).
+Every row cites one source: `Colorado-Startups/website`, [data/geo/regions.geojson](https://github.com/Colorado-Startups/website/blob/9a37dd2bff9d813d1a5c66d24beb406299b07347/data/geo/regions.geojson), feature `fluxon-ridge`, at commit `9a37dd2bff9d813d1a5c66d24beb406299b07347`. That repository's [data/geo/README.md](https://github.com/Colorado-Startups/website/blob/9a37dd2bff9d813d1a5c66d24beb406299b07347/data/geo/README.md) says the loop is traced from US Census TIGERweb road lines (updated 2026-12-11).
 
 | ID | Claim | Status | Source | Notes |
 | --- | --- | --- | --- | --- |

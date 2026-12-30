@@ -23,7 +23,7 @@
     },
     {
      "glob": "02_substance/claims_register.md",
-     "why": "Space Peak's own call under this list: the register is a reference table read by lookup, not a doc read end to end, and the single source the map and claims checker depend on."
+     "why": "Fluxon Ridge's own call under this list: the register is a reference table read by lookup, not a doc read end to end, and the single source the map and claims checker depend on."
     }
    ],
    "areas": [

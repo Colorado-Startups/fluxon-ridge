@@ -1,6 +1,6 @@
-# MASTER_PLAN.md - Space Peak decisions
+# MASTER_PLAN.md - Fluxon Ridge decisions
 
-Paul's dated decisions for Space Peak, each kept word for word. The 2026-07-14 plan they answered is done and lives in git history. Next work is on the [project board](https://github.com/orgs/Colorado-Startups/projects/11).
+Paul's dated decisions for Fluxon Ridge (formerly Space Peak; renamed under Brand Decision 152 on 2026-12-28; live hub `fluxon-ridge.coloradostartups.org`), each kept word for word. The 2026-07-14 plan they answered is done and lives in git history. Next work is on the [project board](https://github.com/orgs/Colorado-Startups/projects/11).
 
 ```mermaid
 flowchart LR

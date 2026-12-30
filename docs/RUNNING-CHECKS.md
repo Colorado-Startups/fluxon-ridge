@@ -32,7 +32,7 @@ python3 04_tools/space_peak_lint.py --self-test
 
 | Topic | Fact |
 | --- | --- |
-| Live site (`spacepeak.co`) | Built and deployed via `@cs/region` in [`Colorado-Startups/website`](https://github.com/Colorado-Startups/website) |
+| Live site (`fluxon-ridge.coloradostartups.org`) | Built and deployed via `@cs/region` in [`Colorado-Startups/website`](https://github.com/Colorado-Startups/website) |
 | Quality build | Needs Chrome, so `ubuntu-latest`. `ubuntu-slim` lost seven lab metrics (#225) |
 | Local-only metrics | `simplicity.*`, the Claude tabs, and admin readings live in `quality/data/local.json`. Refresh by pull request: `collect.mjs --local` at the `pages.yml` pin, then `local-check.mjs --scrub`. `--only <tab>` does one tab |
 | Read goal | 476 words a doc, by Bastion's `countWords`. Near it, a doc trades words and never adds |

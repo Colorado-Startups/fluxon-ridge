@@ -1,6 +1,6 @@
 # Map
 
-The Space Peak map: one MapLibre page over OpenFreeMap with Mapterhorn hillshade, a repository deliverable and the spacepeak.co map's starting point.
+The Fluxon Ridge map: one MapLibre page over OpenFreeMap with Mapterhorn hillshade, a repository deliverable and the fluxon-ridge.coloradostartups.org map's starting point.
 
 ```mermaid
 flowchart LR
@@ -30,7 +30,7 @@ Summits follow register order, not a ranking. Every site in the brief has a GNIS
 | The Spanish Peaks, a pair | West Spanish Peak; East Spanish Peak's feature ID is recorded | G-03 |
 | The Crestones and Great Sand Dunes | Crestone Peak | G-07 |
 
-The loop is the website's, not this project's: coloradostartups.org's Colorado Startups region for Colorado Springs and Fountain, also named "Space Peak". A loop of major roads, it says nothing about where a mass driver would go.
+The loop is the website's, not this project's: coloradostartups.org's Colorado Startups region for Colorado Springs and Fountain, now named "Fluxon Ridge" (renamed from Space Peak under Brand Decision 152). A loop of major roads, it says nothing about where a mass driver would go.
 
 ## Rebuild
 
