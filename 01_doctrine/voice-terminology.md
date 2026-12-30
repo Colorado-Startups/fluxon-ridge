@@ -1,6 +1,8 @@
 # Voice: terminology and lineage
 
-Part of the [Space Peak voice](voice.md).
+Part of the [Fluxon Ridge voice](voice.md).
+
+> **Note (2026-12-28):** Historical 2026-10-08 naming lineage kept intact. Under Brand Decision 152, the Colorado Startups regions were renamed from Space Peak and Fusion Canyon to **Fluxon Ridge** (`fluxon-ridge`, `fluxon-ridge.coloradostartups.org`) and **Plasma Prairie** (`plasma-prairie`, `plasma-prairie.coloradostartups.org`).
 
 ## The project is Space Peak
 
@@ -13,12 +15,12 @@ Why, for anyone tempted to reopen it:
 | Reason | Detail |
 | --- | --- |
 | The field, not the product | The naming formula is *the field plus the type of place*, not *the product plus the type of place*. A satellite is a product. Space is the field, and the corridor does launch, ground systems and space science as well as satellites |
-| The siblings | They name fields too: Photon Mountain, Plasma Prairie. "Satellite Peak" would have been the one product name in a family of fields |
+| The siblings | They name fields too: Photon Mountain, Fusion Canyon. "Satellite Peak" would have been the one product name in a family of fields |
 | One name | A place brand works when there is one name to remember. Two names for one initiative split recall and need explaining every time either appears. The Satellite Sling is not a second name for Space Peak: it names one launcher concept |
 
 ```mermaid
 flowchart LR
-  F["The field: Space, Photon, Fusion"] --> N["Fluxon Ridge, Photon Mountain, Plasma Prairie"]
+  F["The field: Space, Photon, Fusion"] --> N["Space Peak, Photon Mountain, Fusion Canyon"]
   T["The type of place: Peak, Mountain, Canyon"] --> N
 ```
 
