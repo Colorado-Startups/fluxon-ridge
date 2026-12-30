@@ -39,8 +39,8 @@ REGISTER = os.path.join(ROOT, "02_substance", "claims_register.md")
 OUT = os.path.join(ROOT, "03_deliverables", "map", "space_peak_map.geojson")
 
 WEBSITE_REPO = "Colorado-Startups/website"
-WEBSITE_COMMIT = "a5dfeb75477561c87b8f6231b92e33644802754c"
-REGION_ID = "space-peak"
+WEBSITE_COMMIT = "9a37dd2bff9d813d1a5c66d24beb406299b07347"
+REGION_ID = "fluxon-ridge"
 REGION_URL = (f"https://raw.githubusercontent.com/{WEBSITE_REPO}/"
               f"{WEBSITE_COMMIT}/data/geo/regions.geojson")
 GNIS_QUERY = ("https://carto.nationalmap.gov/arcgis/rest/services/geonames/"

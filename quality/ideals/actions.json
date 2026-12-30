@@ -1,5 +1,5 @@
 {
-  "ideal": "Space Peak's one short CI job checks claims, voice, map and contract on every pull request in under a minute, on free public runners.",
+  "ideal": "Fluxon Ridge's one short CI job checks claims, voice, map and contract on every pull request in under a minute, on free public runners.",
   "sources": [
     {"title": "GitHub Docs: Secure use reference", "url": "https://docs.github.com/en/actions/reference/security/secure-use", "date": "2026-11-16"},
     {"title": "GitHub Docs: GitHub Actions billing", "url": "https://docs.github.com/en/billing/concepts/product-billing/github-actions", "date": "2026-11-16"}

@@ -27,4 +27,4 @@ Some metrics need this Mac's own data: the Claude tabs from Claude Code transcri
 
 ## The map at /map/
 
-The same workflow serves the map in `03_deliverables/map/` at `/map/`. It is a repository deliverable, not spacepeak.co. Every summit point keeps its USGS GNIS source, and each figure follows the register's [labelling rule](../02_substance/claims_register.md#labelling-an-unconfirmed-figure).
+The same workflow serves the map in `03_deliverables/map/` at `/map/`. It is a repository deliverable, not fluxon-ridge.coloradostartups.org. Every summit point keeps its USGS GNIS source, and each figure follows the register's [labelling rule](../02_substance/claims_register.md#labelling-an-unconfirmed-figure).

@@ -1,25 +1,25 @@
-# Space Peak
+# Fluxon Ridge
 
-<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.10.0/dist/crests/space-peak-512.png" alt="Space Peak crest" width="72">
+<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v6.1.0/dist/crests/fluxon-ridge-512.png" alt="Fluxon Ridge crest" width="72">
 
 | | |
 | --- | --- |
-| What | [spacepeak.co](https://spacepeak.co) and its speculative thesis: the Satellite Sling, an electromagnetic mass driver bored through a Colorado peak to cut cost-to-orbit |
-| Site | [spacepeak.co](https://spacepeak.co), built from `main` |
+| What | [fluxon-ridge.coloradostartups.org](https://fluxon-ridge.coloradostartups.org) and its speculative thesis: the Satellite Sling, an electromagnetic mass driver bored through a Colorado peak to cut cost-to-orbit |
+| Site | [fluxon-ridge.coloradostartups.org](https://fluxon-ridge.coloradostartups.org), built from `main` |
 | Live | Since 2026-11-28, on Paul's word |
-| Where it stands | The [project board](https://github.com/orgs/Colorado-Startups/projects/11) (start at Next) and [Wiki](https://github.com/Colorado-Startups/space-peak/wiki) |
+| Where it stands | The [project board](https://github.com/orgs/Colorado-Startups/projects/11) (start at Next) and [Wiki](https://github.com/Colorado-Startups/fluxon-ridge/wiki) |
 | Joint project | [Satellite Sling](https://github.com/Colorado-Startups/satellite-sling) ([Project Board #72](https://github.com/orgs/Colorado-Startups/projects/72)): standalone open-source launch blueprint |
 | Start | [docs/START-HERE.md](docs/START-HERE.md), then [CONTRIBUTING.md](CONTRIBUTING.md) |
-| Contribute | Corrections, sources, organisations, questions and tooling welcome via [Discussions](https://github.com/Colorado-Startups/space-peak/discussions) under the [Code of Conduct](CODE_OF_CONDUCT.md) |
-| Whose | Southern Colorado region, built jointly by [Colorado Startups](https://coloradostartups.org) and [Colorado Compute](https://coloradoai.us). Siblings: Photon Mountain, Fusion Canyon, Genome Basin, Aero Plateau, Therma Caldera, Helios Mesa. [Brand guide (`v5.10.0`)](https://colorado-startups.github.io/brand/) |
-| Hero Agents | Keepers and Colympus teammates on `spacepeak.co` are Hero Agents powered by AI and run by Colorado Startups, with human review (Brand Decision 147, [`brand@v5.10.0`](https://github.com/Colorado-Startups/brand/releases/tag/v5.10.0)). Coding-agent governance docs stay separate. |
+| Contribute | Corrections, sources, organisations, questions and tooling welcome via [Discussions](https://github.com/Colorado-Startups/fluxon-ridge/discussions) under the [Code of Conduct](CODE_OF_CONDUCT.md) |
+| Whose | Southern Colorado region, built jointly by [Colorado Startups](https://coloradostartups.org) and [Colorado Compute](https://coloradoai.us). Siblings: Photon Mountain, Plasma Prairie, Neuron Basin, Graviton Upland, Therma Mesa, Zeolite Plateau. [Brand guide (`v6.1.0`)](https://colorado-startups.github.io/brand/) |
+| Hero Agents | Keepers and Colympus teammates on `fluxon-ridge.coloradostartups.org` are Hero Agents powered by AI and run by Colorado Startups, with human review (Brand Decisions 147, 152, and 153, [`brand@v6.1.0`](https://github.com/Colorado-Startups/brand/releases/tag/v6.1.0)). Coding-agent governance docs stay separate. |
 
 **A speculative venture thesis, not an engineering proposal.** The physics is sound. The engineering is 2040s-hard. Every fact about a specific mountain in this repository is a starting point for real diligence, not a verified site assessment.
 
 ```mermaid
 flowchart LR
   D["data/ and 02_substance/"] --> A["Colorado-Startups/website<br/>@cs/region build"]
-  A --> S["spacepeak.co<br/>Workers static assets + /mcp"]
+  A --> S["fluxon-ridge.coloradostartups.org<br/>Workers static assets + /mcp"]
 ```
 
 | Read next | For |
@@ -29,7 +29,7 @@ flowchart LR
 | [docs/RULES.md](docs/RULES.md) | The two files to understand |
 | [docs/QUALITY.md](docs/QUALITY.md) | The Quality and Process pages |
 
-[![Map of the Space Peak region around Colorado Springs and Fountain](https://coloradostartups.org/maps/space-peak.svg)](https://colorado-startups.github.io/space-peak/map/)
+[![Map of the Fluxon Ridge region around Colorado Springs and Fountain](https://coloradostartups.org/maps/fluxon-ridge.svg)](https://colorado-startups.github.io/fluxon-ridge/map/)
 
 The region, not a launch site. Click for the live map.
 
@@ -42,7 +42,7 @@ The region, not a launch site. Click for the live map.
 | `02_substance/` | The concept brief, and claims_register.md |
 | `03_deliverables/` | The map (map/), the three infographics |
 | `04_tools/` | The rules file, the checkers, the map and card-picture builders |
-| `website` | Live [`spacepeak.co`](https://spacepeak.co) Astro build and `/mcp` Worker live in [`Colorado-Startups/website`](https://github.com/Colorado-Startups/website) |
+| `website` | Live [`fluxon-ridge.coloradostartups.org`](https://fluxon-ridge.coloradostartups.org) Astro build and `/mcp` Worker live in [`Colorado-Startups/website`](https://github.com/Colorado-Startups/website) |
 | `data/` | Regional organisation YAML records (`data/orgs/`) and launch estimates |
 | `docs/` | Topic docs and board-card pictures (`docs/cards/cards.json`, `04_tools/space_peak_cards.py`) |
 | `LICENSES/` | The CC0 and 0BSD license texts |
@@ -64,4 +64,4 @@ The region, not a launch site. Click for the live map.
 | The basemap tiles in `03_deliverables/map/index.html`, loaded at view time | [OpenFreeMap](https://openfreemap.org/) ([OpenMapTiles](https://openmaptiles.org/), [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright)), and its terrain from [Mapterhorn](https://mapterhorn.com/attribution) | The map displays their credit |
 | The map's stored data | USGS GNIS points and US Census road lines | CC0 |
 
-Both fonts are bundled with `spacepeak.co` in `Colorado-Startups/website`.
+Both fonts are bundled with `fluxon-ridge.coloradostartups.org` in `Colorado-Startups/website`.

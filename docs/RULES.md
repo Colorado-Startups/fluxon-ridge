@@ -35,4 +35,4 @@ Do not work around a check by rewording a claim into something the regex misses.
 
 ## A template for sibling projects
 
-This scaffolding is built to be copied into sibling projects such as Photon Mountain and Fusion Canyon. The parts worth copying are the rules-in-data pattern and the contract test. So is the one-definition-many-call-sites shape, which keeps the harness and CI from disagreeing.
+This scaffolding is built to be copied into sibling projects such as Photon Mountain and Plasma Prairie. The parts worth copying are the rules-in-data pattern and the contract test. So is the one-definition-many-call-sites shape, which keeps the harness and CI from disagreeing.

@@ -1,10 +1,10 @@
 {
   "_comment": [
     "Source of truth for the required status checks on main. Apply a change with",
-    "  gh api -X PUT repos/Colorado-Startups/space-peak/rulesets/<id> --input <this file, _comment stripped>",
+    "  gh api -X PUT repos/Colorado-Startups/fluxon-ridge/rulesets/<id> --input <this file, _comment stripped>",
     "and read the live ruleset back afterwards.",
     "",
-    "Two checks, the Bastion shape Fusion Canyon also uses: ci / ci-ok, the one verdict of",
+    "Two checks, the Bastion shape Plasma Prairie also uses: ci / ci-ok, the one verdict of",
     ".github/workflows/ci.yml (Bastion ci-standard.yml), and DCO. ci / ci-ok reports on every",
     "pull request, because ci.yml has no paths filter and ci-ok runs with if: always().",
     "integration_id 15368 is GitHub Actions, so only an Actions run can satisfy the ci context.",

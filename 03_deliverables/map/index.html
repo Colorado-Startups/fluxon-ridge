@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Space Peak map</title>
-<meta name="description" content="Space Peak, a speculative venture thesis: the Colorado Startups region loop around Colorado Springs and Fountain and the summits in the concept brief. Every point from USGS GNIS. CC0 data.">
+<title>Fluxon Ridge map</title>
+<meta name="description" content="Fluxon Ridge, a speculative venture thesis: the Colorado Startups region loop around Colorado Springs and Fountain and the summits in the concept brief. Every point from USGS GNIS. CC0 data.">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/5.24.0/maplibre-gl.css" integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=DM+Mono:wght@400;500&display=swap">
 <style>
-/* Brand inks, light only, as on spacepeak.co (issue 258): navy #001970 is the darkest colour. */
+/* Brand inks, light only, as on fluxon-ridge.coloradostartups.org (issue 258): navy #001970 is the darkest colour. */
 :root{
   color-scheme: only light;
   --ground:#F2F4F8; --surface:#FFFFFF; --surface-2:#E6E8F1; --edge:#D6DAE8;
@@ -80,22 +80,22 @@ table.facts td .src{display:block;font-family:'DM Mono',ui-monospace,monospace;f
 </head>
 <body>
 <header>
-  <svg width="30" height="30" viewBox="0 0 64 64" role="img" aria-label="Space Peak mark">
+  <svg width="30" height="30" viewBox="0 0 64 64" role="img" aria-label="Fluxon Ridge mark">
     <path d="M4 58 L32 10 L60 58 Z" fill="var(--c-casing)" opacity=".85"></path>
     <path d="M32 10 L40 24 L32 20 L24 24 Z" fill="var(--surface)"></path>
     <path d="M32 58 Q44 30 58 6" fill="none" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"></path>
   </svg>
   <div>
-    <h1>Space Peak map</h1>
+    <h1>Fluxon Ridge map</h1>
     <div class="sub">Southern Colorado &middot; speculative thesis</div>
   </div>
   <nav aria-label="Project links">
-    <a href="https://github.com/Colorado-Startups/space-peak">Repo</a>
+    <a href="https://github.com/Colorado-Startups/fluxon-ridge">Repo</a>
     <a href="space_peak_map.geojson">Data (GeoJSON, CC0)</a>
-    <a href="https://github.com/Colorado-Startups/space-peak/blob/main/02_substance/claims_register.md">Claims register</a>
+    <a href="https://github.com/Colorado-Startups/fluxon-ridge/blob/main/02_substance/claims_register.md">Claims register</a>
   </nav>
 </header>
-<p class="banner"><b>Speculative.</b> Space Peak is a speculative venture thesis, not an engineering proposal. Each pin's location is from USGS GNIS. Every claim about a summit is from the concept brief and is unverified unless its register row says otherwise.</p>
+<p class="banner"><b>Speculative.</b> Fluxon Ridge hosts this speculative venture thesis, not an engineering proposal. Each pin's location is from USGS GNIS. Every claim about a summit is from the concept brief and is unverified unless its register row says otherwise.</p>
 <main>
   <div id="map" role="region" aria-label="Interactive map. The lists beside it hold the same information."></div>
   <div id="status" hidden></div>
@@ -184,7 +184,7 @@ table.facts td .src{display:block;font-family:'DM Mono',ui-monospace,monospace;f
       'hillshade-shadow-color': css('--dim'),
       'hillshade-highlight-color': css('--surface'),
       'hillshade-accent-color': css('--dim') } }, before);
-    map.addSource('sp', { type: 'geojson', data, attribution: 'Space Peak data: CC0; points USGS GNIS; loop US Census TIGERweb via coloradostartups.org' });
+    map.addSource('sp', { type: 'geojson', data, attribution: 'Fluxon Ridge data: CC0; points USGS GNIS; loop US Census TIGERweb via coloradostartups.org' });
 
     // The region loop: glow, navy casing, line, light fill.
     const region = css('--c-region');
@@ -240,7 +240,7 @@ table.facts td .src{display:block;font-family:'DM Mono',ui-monospace,monospace;f
 
   function buildPanel() {
     const r = byLayer('region')[0].properties;
-    const src = 'coloradostartups.org at a5dfeb7, US Census TIGERweb, 2026-12-11';
+    const src = 'coloradostartups.org at 9a37dd2, US Census TIGERweb, 2026-12-11';
     const rows = [
       ['Roads', r.roads.join(', '), 'R-01'],
       ['Corner cities', r.cities.join(' and '), 'R-02'],

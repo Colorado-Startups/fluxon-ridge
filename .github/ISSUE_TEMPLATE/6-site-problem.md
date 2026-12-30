@@ -1,6 +1,6 @@
 ---
 name: Site or MCP problem
-about: A page on spacepeak.co, or a tool of its /mcp server, is broken or shows something wrong.
+about: A page on fluxon-ridge.coloradostartups.org, or a tool of its /mcp server, is broken or shows something wrong.
 title: "[site] "
 labels: ["site"]
 ---

@@ -1,4 +1,4 @@
-# Space Peak Voice
+# Fluxon Ridge Voice
 
 *Created 2026-10-05. Derived from the Photon Mountain voice doctrine, which this project mirrors for now and will diverge from over time.*
 

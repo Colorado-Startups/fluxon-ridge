@@ -1,3 +1,5 @@
+> **Note (2026-12-28):** Historical 2026-10-05 concept brief kept intact. Under Brand Decision 152, the Colorado Startups region is now **Fluxon Ridge** (`fluxon-ridge`, `fluxon-ridge.coloradostartups.org`) and the standalone launch blueprint lives at [`Colorado-Startups/satellite-sling`](https://github.com/Colorado-Startups/satellite-sling).
+
 # Space Peak
 
 ## A concept brief for a Colorado mass-driver launch complex

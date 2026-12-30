@@ -1,6 +1,8 @@
 # Voice: terminology and lineage
 
-Part of the [Space Peak voice](voice.md).
+Part of the [Fluxon Ridge voice](voice.md).
+
+> **Note (2026-12-28):** Historical 2026-10-08 naming lineage kept intact. Under Brand Decision 152, the Colorado Startups regions were renamed from Space Peak and Fusion Canyon to **Fluxon Ridge** (`fluxon-ridge`, `fluxon-ridge.coloradostartups.org`) and **Plasma Prairie** (`plasma-prairie`, `plasma-prairie.coloradostartups.org`).
 
 ## The project is Space Peak
 

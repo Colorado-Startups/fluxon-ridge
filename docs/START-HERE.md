@@ -3,7 +3,7 @@
 | You want to | Go to |
 | --- | --- |
 | Run checks locally | [3. Set up](#3-set-up-5-min) |
-| View live `spacepeak.co` code | [`Colorado-Startups/website`](https://github.com/Colorado-Startups/website) |
+| View live `fluxon-ridge.coloradostartups.org` code | [`Colorado-Startups/website`](https://github.com/Colorado-Startups/website) |
 | Know where checks run | [7. Where checks run](#7-where-checks-run) |
 | Fix a mountain claim | `02_substance/claims_register.md` |
 
@@ -31,7 +31,7 @@ Fork the repository on GitHub and clone your fork. You need `python3`.
 python3 04_tools/space_peak_contract_test.py
 ```
 
-The latest run on `main` should be green on the [Actions page](https://github.com/Colorado-Startups/space-peak/actions/workflows/ci.yml). If it is not, a clean result means nothing: open a Tooling issue.
+The latest run on `main` should be green on the [Actions page](https://github.com/Colorado-Startups/fluxon-ridge/actions/workflows/ci.yml). If it is not, a clean result means nothing: open a Tooling issue.
 
 ## 4. See the checks work (3 min)
 
@@ -53,13 +53,13 @@ python3 04_tools/space_peak_claims.py --register 02_substance/claims_register.md
 
 ## 5. Where the work is (3 min)
 
-The [Space Peak project board](https://github.com/orgs/Colorado-Startups/projects/11): start at Next. Bugs and quick fixes are issues; larger work is a card.
+The [Fluxon Ridge project board](https://github.com/orgs/Colorado-Startups/projects/11): start at Next. Bugs and quick fixes are issues; larger work is a card.
 
 ## 6. Add an organisation
 
 | Way | How |
 | --- | --- |
-| Website PR | Regional anchor records (`sites/space-peak/pack/anchors.json`) live in `Colorado-Startups/website` |
+| Website PR | Regional anchor records (`sites/fluxon-ridge/pack/anchors.json`) live in `Colorado-Startups/website` |
 | YAML records | Historical per-org files remain in `data/orgs/`, named by `id` |
 
 ## 7. Where checks run

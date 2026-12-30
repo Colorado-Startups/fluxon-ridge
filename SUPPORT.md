@@ -1,6 +1,6 @@
 # Support
 
-Space Peak is a speculative venture thesis and its website, spacepeak.co, not a product: there is nothing to install. Help here means help with the ideas, the evidence and the site.
+Fluxon Ridge hosts this speculative venture thesis and its website, fluxon-ridge.coloradostartups.org, not a product: there is nothing to install. Help here means help with the ideas, the evidence and the site.
 
 ```mermaid
 flowchart LR
@@ -12,7 +12,7 @@ flowchart LR
 
 | You have | Go to |
 | --- | --- |
-| A question | [Discussions](https://github.com/Colorado-Startups/space-peak/discussions), in Q&A |
+| A question | [Discussions](https://github.com/Colorado-Startups/fluxon-ridge/discussions), in Q&A |
 | An idea | Discussions, in Ideas |
 | A claim that is wrong or now verifiable | The **Claim correction** issue form. Bring the source |
 | An organisation that belongs on the map | The **Add your organisation** issue form, with a public source |
