@@ -34,7 +34,7 @@ flowchart LR
 The mountain is the romantic part. The business lives or dies on:
 
 1. **Satellites redesigned to survive the ~200 g design target**. A ruggedized-satellite factory is the real moat.
-2. **The vacuum muzzle**, a membrane or plasma window that holds vacuum while passing a Mach-23 slug.
+2. **The vacuum muzzle**, a membrane or plasma window that holds vacuum while passing a ~Mach 25 slug (`8 km/s`, `24.5` to `24.7` at `260 K` sound speed `~324 m/s`; legacy brief text said "Mach-23", see `claims_register.md` row `P-10`).
 3. **Reliability record**. "Nines" demonstrated by no one so far; this is the key that unlocks overland launch.
 4. **The FAA relationship + a cleared firing lane**, a political achievement as much as an engineering one.
 

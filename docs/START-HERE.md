@@ -17,6 +17,8 @@ flowchart LR
 
 Read `README.md`, then `02_substance/Space-Peak-Concept-Brief.md` as far as "The core insight". You do not need the whole brief yet.
 
+For the standalone open-source launch blueprint, see [`Colorado-Startups/satellite-sling`](https://github.com/Colorado-Startups/satellite-sling) ([Project Board #72](https://github.com/orgs/Colorado-Startups/projects/72)).
+
 The sentence that matters: a speculative venture thesis, not an engineering proposal. Physics sound, engineering 2040s-hard, every mountain fact unverified.
 
 ## 2. One habit (2 min)
